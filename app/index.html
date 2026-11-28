@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Receipts: Black Friday deals with the proof attached</title>
+<meta name="description" content="Black Friday and Cyber Monday deals, each with its store, sale price, usual price, the time the price was read and an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header id="masthead">
+  <a id="brand" href="#">RECEIPTS<span>.</span></a>
+  <p id="tagline">Black Friday &amp; Cyber Monday deals, each with the proof attached</p>
+  <p id="ledger">Reading the deal ledger&hellip;</p>
+</header>
+
+<div id="finder">
+  <aside id="filters" aria-label="Search and filters">
+    <label id="search-box" for="search">
+      <span>Search deals</span>
+      <input id="search" type="search" placeholder="Product, store or coupon code" autocomplete="off">
+    </label>
+    <button id="filters-toggle" type="button">Filters</button>
+    <div id="filter-groups"></div>
+  </aside>
+
+  <main id="list">
+    <div id="toolbar">
+      <p id="count"></p>
+      <div id="chips"></div>
+      <label id="sort-box" for="sort">Sort <select id="sort"></select></label>
+    </div>
+    <div id="results" class="grid"></div>
+  </main>
+</div>
+
+<main id="deal-view"></main>
+
+<footer id="colophon">
+  <p><strong>How to read a card.</strong> The struck-through price is the usual price, the percentage is worked out from the two prices, and the coloured verdict says what the evidence supports: a record low, a strong price, a sale nobody can verify, or a routine one. Every card says when the price was read and links both the source and the product at its store.</p>
+  <p>Prices change fast during sale week: confirm the price at the store before you buy. No affiliate links, no tracking, no cookies.</p>
+</footer>
+</body>
+</html>
