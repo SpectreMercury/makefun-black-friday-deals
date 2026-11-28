@@ -60,7 +60,8 @@ export function renderDealPage(row, others, related, backHref) {
     <h2>How this price was checked</h2>
     <dl>
       <dt>Price read</dt><dd>${checkedLabel(source.at)}</dd>
-      <dt>Where</dt><dd>${escapeHtml(source.where)} · <a href="${source.url}" target="_blank" rel="noopener">open the source &rarr;</a></dd>
+      <dt>Where</dt><dd>${escapeHtml(source.where)} · <a href="${escapeHtml(source.url)}" target="_blank" rel="noopener">open the source &rarr;</a></dd>
+      ${source.also ? `<dt>Also read</dt><dd>${checkedLabel(source.also.at)} in <a href="${source.also.url}" target="_blank" rel="noopener">${escapeHtml(source.also.label)}</a></dd>` : ''}
       <dt>Usual price</dt><dd>${money(deal.was)}: ${describeBasis(deal)}</dd>
       <dt>Store link</dt><dd><a href="${escapeHtml(deal.url)}" target="_blank" rel="noopener">${escapeHtml(deal.url.replace('https://', '').slice(0, 64))}</a></dd>
     </dl>

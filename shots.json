@@ -1,6 +1,6 @@
 [
   { "file": "1-deal-finder.jpg", "path": "#sort=percent", "viewport": { "width": 1280, "height": 800 } },
-  { "file": "2-search-and-filters.jpg", "path": "#q=lego&store=eBay&min=40", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "2-search-and-filters.jpg", "path": "#q=lego&min=40&sort=percent", "viewport": { "width": 1280, "height": 800 } },
   { "file": "3-price-check.jpg", "path": "#deal=airpods-pro-3-amazon", "viewport": { "width": 1280, "height": 800 } },
   { "file": "4-phone.jpg", "path": "#tier=proven", "viewport": { "width": 390, "height": 844 } }
 ]

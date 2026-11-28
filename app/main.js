@@ -3,7 +3,7 @@
 
 import { checkedLabel } from './format.js';
 import { judgeDeal } from './verdict.js';
-import { describeSource } from './sources.js';
+import { countReadAtStore, describeSource } from './sources.js';
 import { countActiveFilters, filterDeals, readStateFromHash, sameProductElsewhere, sortDeals, writeStateToHash } from './filters.js';
 import { renderDealGrid } from './deal-card.js';
 import { renderActiveChips, renderFilterGroups, renderSortMenu } from './filter-panel.js';
@@ -22,7 +22,7 @@ function renderLedgerLine() {
   const stores = new Set(rows.map((row) => row.deal.store)).size;
   const proven = rows.filter((row) => row.verdict.tier === 'proven').length;
   const latest = rows.map((row) => row.source.at).sort().pop();
-  $('ledger').textContent = `${rows.length} deals · ${stores} stores · ${proven} proven lows · prices read ${checkedLabel(latest)}`;
+  $('ledger').textContent = `${rows.length} deals · ${stores} stores · ${proven} proven lows · ${countReadAtStore(rows)} read at the store · last check ${checkedLabel(latest)}`;
 }
 
 function renderList() {

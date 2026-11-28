@@ -90,6 +90,7 @@ h1, h2, h3, p, ul, dl, dd { margin: 0; padding: 0; }
 .elsewhere { font-size: 12.5px; }
 .deal-foot { display: flex; align-items: flex-end; justify-content: space-between; gap: 8px; margin-top: auto; padding-top: 6px; border-top: 1px dashed var(--line); }
 .checked { font-size: 12px; line-height: 1.3; color: var(--soft); }
+.checked-store::before { content: "\2713  at the store · "; font-weight: 700; color: var(--proven); }
 .go { flex: none; padding: 4px 9px; background: var(--hot); color: #fff; font-weight: 700; font-size: 13px; text-decoration: none; border-radius: 3px; white-space: nowrap; }
 .go:hover { background: var(--ink); }
 .empty { grid-column: 1 / -1; padding: 28px; text-align: center; background: var(--card); border: 1px dashed var(--ink); }

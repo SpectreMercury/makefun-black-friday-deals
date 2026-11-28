@@ -47,7 +47,7 @@ export function renderDealCard({ deal, verdict, source }, others = []) {
   ${terms ? `<p class="terms">${terms}</p>` : ''}
   ${renderElsewhere(others)}
   <footer class="deal-foot">
-    <span class="checked">Checked ${checkedLabel(source.at)} · <a href="${source.url}" target="_blank" rel="noopener">${escapeHtml(source.label)}</a></span>
+    <span class="checked checked-${source.kind}">Checked ${checkedLabel(source.at)} · <a href="${escapeHtml(source.url)}" target="_blank" rel="noopener">${escapeHtml(source.label)}</a></span>
     <a class="go" href="${escapeHtml(deal.url)}" target="_blank" rel="noopener">See it at ${escapeHtml(deal.store)} &rarr;</a>
   </footer>
 </article>`;

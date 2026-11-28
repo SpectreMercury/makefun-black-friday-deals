@@ -12,8 +12,8 @@ the product at its store, and a verdict on whether it is really a deal.
 
 ## What it does
 
-- **90 real deals at 11 stores** (Amazon, Walmart, Best Buy, eBay, Lowe's, Lenovo, lululemon, Home
-  Depot, Kohl's, Dick's, B&H Photo), all read on 28 November 2026.
+- **87 real deals at 11 stores** (Amazon, Walmart, Best Buy, eBay, Lowe's, Lenovo, lululemon, Home
+  Depot, Kohl's, Dick's, B&H Photo), all read on 28 November 2026; 16 of them on the store's own pages.
 - **Search and filters that work together**: free-text search, category, store, minimum discount and
   verdict, each option showing how many deals it would leave. The filters live in the address
   (`#q=lego&store=eBay&min=40`), so a view can be bookmarked and the back button undoes a filter.
@@ -34,11 +34,16 @@ the product at its store, and a verdict on whether it is really a deal.
 
 An AI agent found and checked every deal in the session that built this site:
 
-- 86 prices were read in the deal's own listing in [DealNews](https://www.dealnews.com/)'s live
+- 83 prices were read in the deal's own listing in [DealNews](https://www.dealnews.com/)'s live
   feed at 14:29 UTC on 28 November 2026. Each listing names the store and the price, and often the
   price history. The card links that listing and the product page at the store; the store link is
   the address the listing itself sends shoppers to, with the affiliate tags removed.
+- 12 of those were then read again on the product's own page at the store (eBay, lululemon, Lenovo,
+  Walmart) between 14:44 and 14:45 UTC; those cards carry the store's own price and list price and a
+  green "at the store" mark. Three listings that had ended by then were dropped.
 - 4 prices were read on Best Buy's own Black Friday page at 14:27 UTC the same day.
+- Amazon, most Walmart pages, B&H, Kohl's and Home Depot turn automated readers away, so their
+  deals rest on the DealNews listing alone, and the card says so.
 
 The usual price is never invented: `app/deals-data.js` records, for each deal, whether it is the
 list price the source states, the sale price plus the stated saving, worked back from a stated
